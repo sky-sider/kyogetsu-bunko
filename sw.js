@@ -1,8 +1,8 @@
 'use strict';
 // Generated manifest of exact app-shell bytes. No novel/backup/unknown caching.
-const VERSION='v1.0.0';
-const ASSETS={"icon-192.png": "a70c478e53a371bff147c2835ecce90f4ee0bb9baa88cfeb3b992ff8c4d03902", "icon-512.png": "1ea0f2ad296189d449dc7631006ee3c1a6d6b532be0b6b82c188c951bb371685", "icon-maskable-512.png": "49e2d5b458748f8090031fbebe3f8bdf1206c478a7c3435b6084485a1b211b36", "index.html": "3d7c2b547902cd5bcfba4e16eae9b24a73cba4040053ad74d00a02e07f215124", "manifest-index.webmanifest": "6defd0b41d9543d71f1790914d7042afe996abccfeb71e69beb7e35271c6e009", "manifest.webmanifest": "19a27878cfaef19ebb6e4002a9cdf6461062aa80da3371afca882f4f71a93774"};
-const RELEASE='f7e262076492e8082b80483d4551e7449ccacd4006810dde7092fa16a5b4d1af';
+const VERSION='v1.0.1';
+const ASSETS={"icon-192.png": "9dad3e466f31d21e575d3f22ff8119dc5b8b4b6a7b98c59e2624945a5da549e4", "icon-512.png": "c52962980c0431eb9054ff24b95b09171f9ae407955f529ff99a9c8d74a1908a", "icon-maskable-512.png": "2745ad54fc6d53c3ea3614b64def80c92e7c0915b7a1a044469e699793e7df82", "index.html": "84c6c5716b186ae43d56849ef47c678f933cbbcfed7e5c3f938b6cbbf2f27ea8", "manifest-index.webmanifest": "6defd0b41d9543d71f1790914d7042afe996abccfeb71e69beb7e35271c6e009", "manifest.webmanifest": "19a27878cfaef19ebb6e4002a9cdf6461062aa80da3371afca882f4f71a93774"};
+const RELEASE='e3c7639014d66ec3ed2d18f132695cd87575708f34de255b66f50d68a7d48701';
 const SCOPE=self.registration.scope;
 const PREFIX='yohaku-shell:'+encodeURIComponent(SCOPE)+':';
 const CACHE=PREFIX+VERSION+':'+RELEASE;
