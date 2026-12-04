@@ -1,8 +1,8 @@
 'use strict';
 // Generated manifest of exact app-shell bytes. No novel/backup/unknown caching.
-const VERSION='v0.7.0';
-const ASSETS={"icon-192.png": "ce127290c048ce19197b0a22074944bae474a51cb61b997d4cf37348f561fc2b", "icon-512.png": "c0c5188ac89f505c0cf4e47127240b7d25a90c4b6ebfe80111453a481cc080c2", "icon-maskable-512.png": "c0c5188ac89f505c0cf4e47127240b7d25a90c4b6ebfe80111453a481cc080c2", "index.html": "31f43597ada67d922d44935548e3cb584b129cf01f420e44bd7bbd2d1e5f5767", "manifest-index.webmanifest": "12002958561cfc09958b795a30b3bebb452cee95fe764035d080c1c56a504359", "manifest.webmanifest": "5e734cacc6d494809ca0e12ffac958d49344618a0f8c94810bbdd9bd7b422d15"};
-const RELEASE='ee5d0dac21555b4c03b136a36a9905e8936f0e2ac196c7fcdaf19a8458f116f9';
+const VERSION='v0.8.6';
+const ASSETS={"icon-192.png": "a70c478e53a371bff147c2835ecce90f4ee0bb9baa88cfeb3b992ff8c4d03902", "icon-512.png": "1ea0f2ad296189d449dc7631006ee3c1a6d6b532be0b6b82c188c951bb371685", "icon-maskable-512.png": "49e2d5b458748f8090031fbebe3f8bdf1206c478a7c3435b6084485a1b211b36", "index.html": "8ee0896a8235e3f40672a6efaaffaf503f4f90a9df24a3b41763422b3a442324", "manifest-index.webmanifest": "6defd0b41d9543d71f1790914d7042afe996abccfeb71e69beb7e35271c6e009", "manifest.webmanifest": "19a27878cfaef19ebb6e4002a9cdf6461062aa80da3371afca882f4f71a93774"};
+const RELEASE='c8b644ec294ff2e19b99c7bcbbacc3857fc3ec3d3286ca898a6cdc4e328322b7';
 const SCOPE=self.registration.scope;
 const PREFIX='yohaku-shell:'+encodeURIComponent(SCOPE)+':';
 const CACHE=PREFIX+VERSION+':'+RELEASE;
@@ -25,7 +25,7 @@ self.addEventListener('fetch',e=>{
  e.respondWith((async()=>{const c=await caches.open(CACHE),cached=await c.match(absolute(name));if(await valid(cached,name))return cached;
  // Repair only the exact same release, never accept mixed-version bytes.
  try{const fresh=await fetch(absolute(name),{cache:'no-store',redirect:'error',credentials:'same-origin'});if(await valid(fresh,name)){await c.put(absolute(name),fresh.clone());return fresh}}catch(_){}
- return new Response('余白文庫：アプリ資産の確認に失敗しました。オンラインで同じ版を再取得してください。サイトデータは削除しないでください。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}})})());
+ return new Response('梟月文庫：アプリ資産の確認に失敗しました。オンラインで同じ版を再取得してください。サイトデータは削除しないでください。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}})})());
 });
 
 // Read-only app-shell health check. No book data or filesystem access.

@@ -1,13 +1,13 @@
 {
-  "name": "余白文庫（仮）",
-  "short_name": "余白文庫",
+  "name": "梟月文庫",
+  "short_name": "梟月文庫",
   "id": "",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#f4f1ea",
-  "theme_color": "#344b45",
+  "theme_color": "#161D29",
   "icons": [
     {
       "src": "icon-192.png",
